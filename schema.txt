@@ -1,0 +1,17 @@
+Field	Type	Null	Key	Default	Extra
+prn	varchar(50)	NO	PRI	NULL	
+fullname	varchar(100)	YES		NULL	
+dob	varchar(50)	YES		NULL	
+mobile	varchar(20)	YES		NULL	
+email	varchar(100)	YES		NULL	
+s_address	text	YES		NULL	
+city	varchar(50)	YES		NULL	
+state	varchar(50)	YES		NULL	
+stud_image	varchar(255)	YES		NULL	
+Field	Type	Null	Key	Default	Extra
+id	int(11)	NO	PRI	NULL	auto_increment
+tenth	varchar(50)	YES		NULL	
+twelth	varchar(50)	YES		NULL	
+grad	varchar(50)	YES		NULL	
+pg	varchar(50)	YES		NULL	
+extra_cr	varchar(255)	YES		NULL	

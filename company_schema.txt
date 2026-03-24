@@ -1,0 +1,6 @@
+Field	Type	Null	Key	Default	Extra
+cregno	varchar(50)	NO	PRI	NULL	
+cname	varchar(100)	YES		NULL	
+clocation	varchar(100)	YES		NULL	
+c_personname	varchar(100)	YES		NULL	
+c_person_mob	varchar(20)	YES		NULL	
